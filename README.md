@@ -2,6 +2,8 @@
 
 > **Fully Dynamic Single-Source Shortest Paths Using Euler Tour Trees: An Experimental Evaluation on Road Networks**
 > by Narendranaath S R, Lathika Shree R S, Neha Sawant and Parveen Sultana H (VIT Vellore).
+>
+> Maintained by Narendranaath S R
 
 The method keeps shortest-path distances from one source up to date while edges are inserted and deleted.
 It has two layers:
