@@ -1,0 +1,18 @@
+c Tiny road network in DIMACS format (same graph as examples/demo.cpp)
+c   vertices 1..6 = A..F ; every road appears in both directions
+c   the C-E road appears twice: lengths 2 and 7 -> the loader must keep 2
+p sp 6 14
+a 1 2 1
+a 2 1 1
+a 2 3 1
+a 3 2 1
+a 3 4 1
+a 4 3 1
+a 4 5 1
+a 5 4 1
+a 5 6 1
+a 6 5 1
+a 3 5 2
+a 5 3 2
+a 3 5 7
+a 5 3 7

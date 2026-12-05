@@ -1,0 +1,22 @@
+# compiled programs (make)
+paper_bench
+test_ett
+test_connectivity
+test_sssp
+test_loader
+test_rr
+demo_example
+*.o
+*.dSYM/
+
+# output of quick runs and generated files
+results_quick/
+results_quick.zip
+results.zip
+results/run.log
+
+tables/
+
+# system files
+.DS_Store
+__pycache__/

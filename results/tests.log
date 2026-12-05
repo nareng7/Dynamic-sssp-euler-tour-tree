@@ -1,0 +1,12 @@
+test_ett: ALL PASSED (600000 checks, 40 random forests x 1500 operations)
+test_connectivity: ALL PASSED
+  24593056 pairwise connectivity checks against BFS
+  21812 deletions (13142 of tree edges, 4961 replacement edges found)
+  highest edge level reached: 4  (levels > 0 prove promotions happened)
+test_sssp: ALL PASSED
+  165526 updates, every one verified against a fresh Dijkstra (50442087 vertex distance checks)
+  insertions: 83054 | deletions of edges NOT on the shortest-path tree (case A): 45240
+  deletions of edges ON the shortest-path tree (case B): 37232, of which cut off by layer 1: 14097
+test_loader: ALL PASSED (tiny road network loaded, duplicates merged, 4 bad files rejected)
+test_phase1: ALL PASSED
+  92501 updates; 42154862 distance checks (RR and ETT vs Dijkstra); 3828800 query checks (BFS and labels vs ETT); 9328 cut-off deletions

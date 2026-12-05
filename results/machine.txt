@@ -1,0 +1,16 @@
+Date: Wed Nov 25 12:37:43 IST 2026
+CPU / chip: Apple M1
+Memory (GB): 16
+CPU cores: 8
+      Model Name: MacBook Pro
+      Model Identifier: MacBookPro17,1
+      Chip: Apple M1
+      Total Number of Cores: 8 (4 Performance and 4 Efficiency)
+      Memory: 16 GB
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+Compiler:
+Apple clang version 21.0.0 (clang-2100.1.1.101)
+Target: arm64-apple-darwin25.6.0
+Flags: -std=c++17 -O2 (single-threaded)
